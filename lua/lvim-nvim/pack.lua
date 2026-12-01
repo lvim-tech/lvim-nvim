@@ -50,6 +50,7 @@ return {
         "lvim-tech/lvim-cmp",
         "lvim-tech/lvim-color-picker",
         "lvim-tech/lvim-colorscheme",
+        "lvim-tech/lvim-commander",
         "lvim-tech/lvim-comment",
         "lvim-tech/lvim-context",
         "lvim-tech/lvim-control-center",

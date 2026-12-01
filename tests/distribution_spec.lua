@@ -49,16 +49,25 @@ end
 --   lvim-gtk   — the standing audit rule excludes it (it is not a Neovim plugin).
 --   lvim-pack  — the loader that READS this manifest; it has to be installed before it can bundle
 --                anything, so listing it would be circular.
---   lvim-fuzzy-{cli,commander,core,plugin,plugin-preview,plugin-open,ui} — Rust crates and programs (lfz, lvim-fuzzy-commander and
---                what they are made of), not Neovim plugins: nothing for a plugin manager to put on the runtimepath.
+--   lvim-fuzzy-{cli,commander,commander-core,core,plugin,plugin-devices,plugin-git,plugin-modes,plugin-open,plugin-preview,plugin-remote,ui} — Rust
+--                crates and programs (lfz, lvim-fuzzy-commander and what they are made of), not Neovim plugins: nothing for a plugin manager
+--                to put on the runtimepath.
+--   lvim-fuzzy-zsh, lvim-fuzzy-zsh-autosuggestion — zsh plugins, sourced by the shell, not Neovim plugins.
 local NOT_DISTRIBUTED = {
     ["lvim-gtk"] = true,
     ["lvim-pack"] = true,
     ["lvim-fuzzy-cli"] = true,
     ["lvim-fuzzy-commander"] = true,
+    ["lvim-fuzzy-commander-core"] = true,
     ["lvim-fuzzy-core"] = true,
     ["lvim-fuzzy-plugin"] = true,
     ["lvim-fuzzy-plugin-preview"] = true,
+    ["lvim-fuzzy-plugin-devices"] = true,
+    ["lvim-fuzzy-plugin-git"] = true,
+    ["lvim-fuzzy-plugin-modes"] = true,
+    ["lvim-fuzzy-plugin-remote"] = true,
+    ["lvim-fuzzy-zsh"] = true,
+    ["lvim-fuzzy-zsh-autosuggestion"] = true,
     ["lvim-fuzzy-plugin-open"] = true,
     ["lvim-fuzzy-ui"] = true,
 }
