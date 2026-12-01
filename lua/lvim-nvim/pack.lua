@@ -59,6 +59,7 @@ return {
         "lvim-tech/lvim-files",
         "lvim-tech/lvim-forge",
         "lvim-tech/lvim-git",
+        "lvim-tech/lvim-hex",
         "lvim-tech/lvim-indent",
         "lvim-tech/lvim-jump",
         "lvim-tech/lvim-keyring",
