@@ -84,6 +84,7 @@ return {
         "lvim-tech/lvim-term",
         "lvim-tech/lvim-test",
         "lvim-tech/lvim-tex",
+        "lvim-tech/lvim-todo",
         "lvim-tech/lvim-undo",
         "lvim-tech/lvim-vault",
         "lvim-tech/lvim-winmove",
