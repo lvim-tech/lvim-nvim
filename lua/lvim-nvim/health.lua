@@ -36,10 +36,10 @@ function M.check()
     local h = vim.health
     h.start("lvim-nvim")
 
-    if vim.fn.has("nvim-0.12") == 1 then
-        h.ok("Neovim >= 0.12")
+    if vim.fn.has("nvim-0.13") == 1 then
+        h.ok("Neovim >= 0.13")
     else
-        h.warn("Neovim < 0.12 — some lvim-tech plugins target 0.12+")
+        h.warn("Neovim < 0.13 — some lvim-tech plugins target 0.13+")
     end
 
     -- lvim-pkg drives the bundle pass that CONSUMES pack.lua; without it the manifest is never expanded and the

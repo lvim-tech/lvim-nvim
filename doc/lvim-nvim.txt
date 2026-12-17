@@ -27,7 +27,7 @@ then the whole set arrives via the manifest, as below.
 ==============================================================================
 2. INSTALL                                                   *lvim-nvim-install*
 
-Requires Neovim >= 0.12.x — lvim-installer and lvim-pkg use Neovim's native
+Requires Neovim >= 0.13.x — lvim-installer and lvim-pkg use Neovim's native
 `vim.pack`.
 
 lvim-installer / lvim-pkg (recommended) — the whole set. Open the Plugins tab and

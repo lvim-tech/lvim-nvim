@@ -15,7 +15,7 @@ not change either way.
 
 ## Installation
 
-Requires **Neovim >= 0.12.x** — the bundled lvim-installer and lvim-pkg use Neovim's native `vim.pack`.
+Requires **Neovim >= 0.13.x** — the bundled lvim-installer and lvim-pkg use Neovim's native `vim.pack`.
 
 ### lvim-installer / lvim-pkg — the whole set (recommended)
 
