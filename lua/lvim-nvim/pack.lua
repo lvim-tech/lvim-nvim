@@ -69,6 +69,7 @@ return {
         "lvim-tech/lvim-linguistics",
         "lvim-tech/lvim-move",
         "lvim-tech/lvim-pairs",
+        "lvim-tech/lvim-player",
         "lvim-tech/lvim-preview",
         "lvim-tech/lvim-qf-loc",
         "lvim-tech/lvim-remote",
